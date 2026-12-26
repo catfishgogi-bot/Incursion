@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "incursion",
+  "version": "${version}",
+  "name": "Incursion",
+  "description": "Un mundo invertido viene a colisionar con el tuyo.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.incursion.Incursion"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}

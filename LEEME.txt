@@ -1,0 +1,10 @@
+INCURSION - Fabric 1.21.11
+
+Compilar (necesita JDK 21 e internet):
+  Windows:  gradlew.bat build
+  Linux/Mac: ./gradlew build
+El mod queda en build/libs/incursion-1.0.0.jar (no el que termina en -sources).
+Cópialo a .minecraft/mods junto con Fabric API.
+
+Probar (mundo NUEVO con trucos activados):
+  /incursion dia1 | dia2 | dia3 | final
